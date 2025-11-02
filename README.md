@@ -30,7 +30,6 @@ Este repositório faz parte do **2º Desafio de Projeto** do **Santander Code Gi
 ## Estrutura do Repositório
 
 ```
-AWS-Step-Functions-Workflows/
 |
 ├── README.md           # Documentação principal
 └── notes/
